@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Encuesta</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../static/styles.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body class="form-page">
+
+  <!-- Top Navigation -->
+  <div class="top-nav">
+    <a href="../index.html" class="nav-btn">Inicio</a>
+    <a href="datos.html" class="nav-btn">Datos Personales</a>
+    <a href="encuesta.html" class="nav-btn active">Encuesta</a>
+  </div>
+
+  <!-- Botón de modo oscuro -->
+  <button class="toggle-theme" id="themeButton">🌙 Modo Oscuro</button>
+
+  <!-- Formulario de encuesta -->
+  <div class="form-container">
+    <h1>Encuesta</h1>
+    <form id="encuestaForm">
+      
+      <label>Gustos Musicales:</label>
+      <div class="checkbox-row">
+        <label><input type="checkbox" name="musica" value="Rock"> Rock</label>
+        <label><input type="checkbox" name="musica" value="Pop"> Pop</label>
+        <label><input type="checkbox" name="musica" value="Reggaeton"> Reggaeton</label>
+        <label><input type="checkbox" name="musica" value="Jazz"> Jazz</label>
+      </div>
+
+      <label for="deporte">Gustos Deportivos:</label>
+      <input type="text" id="deporte" name="deporte" placeholder="Deportes que te gustan">
+
+      <label for="estudios">Estudios:</label>
+      <input type="text" id="estudios" name="estudios" placeholder="Nivel de estudios">
+
+      <label for="laboral">Laborales:</label>
+      <input type="text" id="laboral" name="laboral" placeholder="Situación laboral">
+
+      <label for="opinion">Opinión adicional:</label>
+      <textarea id="opinion" name="opinion" rows="3" placeholder="Escribe tu opinión"></textarea>
+
+      <button type="submit" id="encuestaSubmit">Enviar Encuesta</button>
+      <p id="status-encuesta" class="status-msg"></p>
+    </form>
+  </div>
+
+  <!-- JS principal -->
+  <script src="../js/script.js" defer></script>
+</body>
+</html>

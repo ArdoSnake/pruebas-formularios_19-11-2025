@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inicio - Formularios</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+  <!-- Botón de modo oscuro -->
+  <button class="toggle-theme" id="themeButton">🌙 Modo Oscuro</button>
+
+  <main class="home">
+    <div class="hero">
+      <img src="static/images/logo.png" alt="Logo" class="hero-img">
+      <h1>Bienvenido</h1>
+      <p class="subtitle">Proyecto — Formularios con EmailJS, diseño minimalista y modo noche</p>
+
+      <div class="btn-row">
+        <a class="btn" href="templates/datos.html">Formulario de Datos Personales</a>
+        <a class="btn" href="templates/encuesta.html">Formulario de Encuesta</a>
+        <a class="btn ghost" href="index.html">Inicio</a>
+      </div>
+
+      <div class="sparkles" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- JS principal -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
